@@ -1,5 +1,34 @@
 # Dictum Nothy — changelog
 
+## 2.1.109 — 2026-12-02
+
+### Русский
+
+Установите это обновление: если кнопка «Установить сейчас» серая, подождите, пока пакет загрузится. Дальше Dictum будет обновляться сам. Исправлены невидимое окно, которое перехватывало клики, и запись без панели.
+
+- Кнопка «Установить сейчас» была серой и не нажималась, потому что окно обновления открывалось раньше, чем пакет успевал загрузиться. Теперь окно появляется, только когда обновление готово к установке. Если у вас кнопка серая сейчас, подождите минуту-две, пока не появится «Пакет загружен», или скачайте Dictum с dictumpro.app.
+- Dictum обновляется сам. Новая версия скачивается в фоне и ставится, когда вы им не пользуетесь: запись не идёт, панель закрыта или её текст сохранён в Историю. Перед перезапуском вверху экрана на секунду появляется «Dictum обновляется». Если установка трижды не удалась, Dictum покажет окно обновления, как раньше.
+- Окна Dictum больше не перехватывают клики и клавиатуру, пока их не видно: ни до того, как окно нарисовалось, ни в прозрачных полях по краям. Если содержимое окна сломалось (так macOS иногда поступает при нехватке памяти), Dictum восстанавливает его сам, без перезапуска; раньше оставалась невидимая область под вырезом экрана, а запись шла без панели до перезапуска приложения. Если в этот момент шла запись, вверху экрана появится «Панель не открылась».
+- Dictum отправляет нам обезличенные отчёты о сбоях: только вид сбоя, версию и числа, без вашего текста, путей к файлам и названий окон. Так мы узнаём о проблемах раньше, чем вы о них напишете.
+
+### English
+
+Install this update: if the Install now button is grey, wait until the package finishes downloading. From now on Dictum updates itself. Fixed an invisible window that caught clicks and recording without a panel.
+
+- The Install now button was grey and could not be pressed because the update window opened before the package finished downloading. Now the window appears only when the update is ready to install. If your button is grey right now, wait a minute or two until «Package downloaded» appears, or download Dictum from dictumpro.app.
+- Dictum updates itself. A new version downloads in the background and installs when you are not using Dictum: no recording is running, the panel is closed or its text is saved to History. Before the restart «Dictum is updating» appears at the top of the screen for a second. If the install fails three times, Dictum shows the update window as before.
+- Dictum windows no longer take clicks or the keyboard while you cannot see them: not before the window has drawn, and not in the transparent margins at its edges. If a window's content breaks (macOS sometimes does this under memory pressure), Dictum restores it by itself without a restart; before, an invisible area stayed under the notch and recordings ran without a panel until the app was restarted. If a recording was running at that moment, «The panel did not open» appears at the top of the screen.
+- Dictum sends us anonymous failure reports: only the kind of failure, the version and numbers, never your text, file paths or window titles. This way we learn about problems before you have to tell us.
+
+### Español
+
+Instale esta actualización: si el botón Instalar ahora está gris, espere a que termine la descarga del paquete. A partir de ahora Dictum se actualiza solo. Corregidos una ventana invisible que capturaba los clics y la grabación sin panel.
+
+- El botón Instalar ahora estaba gris y no se podía pulsar porque la ventana de actualización se abría antes de que terminara la descarga del paquete. Ahora la ventana aparece solo cuando la actualización está lista para instalarse. Si su botón está gris ahora, espere uno o dos minutos hasta que aparezca «Paquete descargado», o descargue Dictum en dictumpro.app.
+- Dictum se actualiza solo. La nueva versión se descarga en segundo plano y se instala cuando no está usando Dictum: no hay grabación, el panel está cerrado o su texto está guardado en el Historial. Antes de reiniciar aparece «Dictum se está actualizando» en la parte superior de la pantalla durante un segundo. Si la instalación falla tres veces, Dictum muestra la ventana de actualización como antes.
+- Las ventanas de Dictum ya no capturan los clics ni el teclado mientras no se ven: ni antes de que la ventana se dibuje ni en los márgenes transparentes de sus bordes. Si el contenido de una ventana se rompe (macOS a veces lo hace con poca memoria), Dictum lo restaura solo, sin reiniciar; antes quedaba una zona invisible bajo la muesca y la grabación seguía sin panel hasta reiniciar la app. Si en ese momento se estaba grabando, aparece «El panel no se abrió» en la parte superior de la pantalla.
+- Dictum nos envía informes de fallos anónimos: solo el tipo de fallo, la versión y números, nunca su texto, rutas de archivos ni títulos de ventanas. Así conocemos los problemas antes de que tenga que contárnoslos.
+
 ## 2.1.107 — 2026-11-27
 
 ### Русский
