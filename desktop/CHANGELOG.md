@@ -1,5 +1,34 @@
 # Dictum Nothy — changelog
 
+## 2.1.112 — 2026-12-07
+
+### Русский
+
+Расшифровка файлов, ссылок и записей экрана прямо в Dictum, запись экрана со звуком. Исправлено невидимое окно обновления, которое перекрывало строку меню и не давало нажать «Обновить».
+
+- Окно обновления было невидимым, но при этом перехватывало щелчки над строкой меню вокруг выреза экрана, включая значок Dictum: казалось, что кнопка «Обновить» не нажимается, а строка меню «умерла» до перезапуска Dictum. Теперь окно видно, оно принимает щелчки только когда нарисовано и никогда не перекрывает строку меню. «Проверить обновления» в меню Dictum сначала проверяет и, если обновлений нет, просто сообщает об этом уведомлением.
+- Расшифровка: перетащите на панель Dictum аудио или видео, вставьте ссылку на видео или выберите «Расшифровать в Dictum» в Finder. Dictum расшифрует запись на вашем Mac, разделит её по говорящим и сохранит текст и субтитры в папку «Фильмы/Dictum». Ход работы виден на карточке в правом верхнем углу.
+- Запись экрана: выберите область, при желании включите микрофон и звук системы. Окна Dictum в запись не попадают, а готовое видео можно сразу расшифровать.
+- Запросы доступа к микрофону и записи экрана, а также пункт в Finder теперь на языке вашей системы: русском, английском или испанском.
+
+### English
+
+Transcribe files, links and screen recordings right in Dictum, and record your screen with sound. Fixed the invisible update window that covered the menu bar and kept the Update button out of reach.
+
+- The update window was invisible yet caught clicks over the menu bar around the notch, including the Dictum icon: the Update button seemed dead and the menu bar stopped responding until Dictum was restarted. Now the window is visible, takes clicks only once it is drawn and never covers the menu bar. «Check for updates» in the Dictum menu checks first and, when you are up to date, just tells you so with a notification.
+- Transcription: drop audio or video on the Dictum panel, paste a video link or choose «Transcribe in Dictum» in Finder. Dictum transcribes it on your Mac, splits it by speaker and saves the text and subtitles to Movies/Dictum. Progress shows on a card in the top right corner.
+- Screen recording: pick an area and, if you like, turn on the microphone and system sound. Dictum's own windows stay out of the recording, and the finished video can be transcribed right away.
+- The microphone and screen recording permission prompts and the Finder item now follow your system language: Russian, English or Spanish.
+
+### Español
+
+Transcriba archivos, enlaces y grabaciones de pantalla directamente en Dictum, y grabe la pantalla con sonido. Corregida la ventana de actualización invisible que tapaba la barra de menús e impedía pulsar Actualizar.
+
+- La ventana de actualización era invisible pero capturaba los clics sobre la barra de menús alrededor de la muesca, incluido el icono de Dictum: el botón Actualizar parecía no responder y la barra de menús dejaba de funcionar hasta reiniciar Dictum. Ahora la ventana se ve, solo acepta clics cuando está dibujada y nunca tapa la barra de menús. «Buscar actualizaciones» en el menú de Dictum primero comprueba y, si ya tiene la última versión, solo se lo indica con una notificación.
+- Transcripción: arrastre audio o vídeo al panel de Dictum, pegue un enlace de vídeo o elija «Transcribir en Dictum» en Finder. Dictum lo transcribe en su Mac, lo separa por hablantes y guarda el texto y los subtítulos en Películas/Dictum. El progreso se ve en una tarjeta en la esquina superior derecha.
+- Grabación de pantalla: elija un área y, si quiere, active el micrófono y el sonido del sistema. Las ventanas de Dictum no aparecen en la grabación y el vídeo terminado se puede transcribir al momento.
+- Las solicitudes de acceso al micrófono y a la grabación de pantalla, y la opción de Finder, ahora siguen el idioma del sistema: ruso, inglés o español.
+
 ## 2.1.111 — 2026-12-02
 
 ### Русский
