@@ -7,6 +7,21 @@
     <language>en</language>
 
     <item>
+      <title>Dictum Nothy 2.1.115</title>
+      <pubDate>Mon, 14 Dec 2026 19:30:51 GMT</pubDate>
+      <sparkle:version>2001115</sparkle:version>
+      <sparkle:shortVersionString>2.1.115</sparkle:shortVersionString>
+      <description><![CDATA[[ru]
+<p>Установщик Windows подписан компанией Wellwon Limited. Если у вас версия 2.1.114 или более ранняя, выйдите из Dictum и один раз установите обновление вручную с сайта Dictum. На Mac обновление работает как обычно.</p><ul><li>Перед установкой следующего обновления Dictum для Windows проверит подпись установщика и сверит сертификат издателя.</li><li>Обновлены компоненты интерфейса и управления окнами на macOS и Windows. Расшифровка файлов и ссылок и запись экрана пока доступны только на Mac.</li></ul>
+[en]
+<p>The Windows installer is signed by Wellwon Limited. If you have version 2.1.114 or earlier, quit Dictum and install this update manually from the Dictum website once. Mac updates work as usual.</p><ul><li>Before installing the next update, Dictum for Windows will verify the installer signature and check the publisher certificate.</li><li>Updated the interface and window management components on macOS and Windows. File and link transcription and screen recording remain available only on Mac.</li></ul>
+[es]
+<p>Wellwon Limited firma el instalador de Windows. Si usa la versión 2.1.114 o una anterior, salga de Dictum e instale esta actualización manualmente desde el sitio de Dictum una vez. En Mac, las actualizaciones funcionan como siempre.</p><ul><li>Antes de instalar la próxima actualización, Dictum para Windows verificará la firma del instalador y el certificado del editor.</li><li>Actualizamos los componentes de la interfaz y la gestión de ventanas en macOS y Windows. La transcripción de archivos y enlaces y la grabación de pantalla siguen disponibles solo en Mac.</li></ul>]]></description>
+      <dictum:sha256>60e7ac20498b7b2e417843b57e9e5e4b43b233561c9805fc77985bedbf3ec4a4</dictum:sha256>
+      <enclosure url="https://github.com/WellWon-Limited/dictum-releases/releases/download/nothy-v2.1.115/Dictum-Nothy-2.1.115-windows-x64-setup.exe" length="19477240" type="application/octet-stream" sparkle:version="2001115" sparkle:shortVersionString="2.1.115" />
+    </item>
+
+    <item>
       <title>Dictum Nothy 2.1.114</title>
       <pubDate>Mon, 14 Dec 2026 16:00:48 GMT</pubDate>
       <sparkle:version>2001114</sparkle:version>

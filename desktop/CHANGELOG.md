@@ -1,5 +1,28 @@
 # Dictum Nothy — changelog
 
+## 2.1.115 — 2026-12-14
+
+### Русский
+
+Установщик Windows подписан компанией Wellwon Limited. Если у вас версия 2.1.114 или более ранняя, выйдите из Dictum и один раз установите обновление вручную с сайта Dictum. На Mac обновление работает как обычно.
+
+- Перед установкой следующего обновления Dictum для Windows проверит подпись установщика и сверит сертификат издателя.
+- Обновлены компоненты интерфейса и управления окнами на macOS и Windows. Расшифровка файлов и ссылок и запись экрана пока доступны только на Mac.
+
+### English
+
+The Windows installer is signed by Wellwon Limited. If you have version 2.1.114 or earlier, quit Dictum and install this update manually from the Dictum website once. Mac updates work as usual.
+
+- Before installing the next update, Dictum for Windows will verify the installer signature and check the publisher certificate.
+- Updated the interface and window management components on macOS and Windows. File and link transcription and screen recording remain available only on Mac.
+
+### Español
+
+Wellwon Limited firma el instalador de Windows. Si usa la versión 2.1.114 o una anterior, salga de Dictum e instale esta actualización manualmente desde el sitio de Dictum una vez. En Mac, las actualizaciones funcionan como siempre.
+
+- Antes de instalar la próxima actualización, Dictum para Windows verificará la firma del instalador y el certificado del editor.
+- Actualizamos los componentes de la interfaz y la gestión de ventanas en macOS y Windows. La transcripción de archivos y enlaces y la grabación de pantalla siguen disponibles solo en Mac.
+
 ## 2.1.114 — 2026-12-14
 
 ### Русский
